@@ -137,7 +137,9 @@ img {
 }
 
 
-/* LOGO */
+/* =========================================================
+   LOGO
+   ========================================================= */
 
 .logo {
     width: 42px;
@@ -162,7 +164,9 @@ img {
 }
 
 
-/* NAV */
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
 
 .navbar nav {
     display: flex;
@@ -175,6 +179,8 @@ img {
 }
 
 .navbar nav a {
+    display: inline-block;
+
     padding: 9px 14px;
 
     color: #85878c;
@@ -195,60 +201,14 @@ img {
     background: rgba(255,255,255,0.07);
 }
 
-/* LOGO */
 
-.logo {
-    width: 42px;
-    height: 42px;
-
-    display: grid;
-    place-items: center;
-
-    border-radius: 12px;
-
-    background: #fff;
-    color: #08090b;
-
-    font-size: 20px;
-    font-weight: 800;
-}
-
-.logo span {
-    color: #2563eb;
-}
-
-
-/* NAV */
-
-.navbar nav {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.navbar nav a {
-    padding: 9px 14px;
-
-    color: #85878c;
-
-    font-size: 13px;
-
-    border-radius: 10px;
-
-    transition: 0.3s ease;
-}
-
-.navbar nav a:hover,
-.navbar nav a.active {
-    color: #fff;
-
-    background: rgba(255,255,255,0.07);
-}
-
-
-/* NAV BUTTON */
+/* =========================================================
+   NAV BUTTON — LET'S TALK
+   ========================================================= */
 
 .nav-button {
+    display: inline-block;
+
     padding: 10px 17px;
 
     background: #fff;
@@ -269,11 +229,11 @@ img {
 .nav-button:hover {
     transform: translateY(-2px);
 }
+
+
 /* =========================================================
    NAVBAR RESPONSIVE
    ========================================================= */
-
-/* Smaller laptops / tablets */
 
 @media (max-width: 900px) {
 
@@ -283,6 +243,7 @@ img {
     }
 
     .navbar nav {
+        display: flex;
         gap: 2px;
     }
 
@@ -299,13 +260,7 @@ img {
 }
 
 
-/* Mobile */
-
 @media (max-width: 650px) {
-
-    .navbar {
-        justify-content: space-between;
-    }
 
     .navbar nav {
         display: none;
@@ -317,8 +272,6 @@ img {
 
 }
 
-
-/* Very small mobile */
 
 @media (max-width: 400px) {
 
@@ -2019,19 +1972,4 @@ img {
         font-size: 40px;
     }
 
-}
-/* =========================================================
-   NAVBAR VISIBILITY FIX
-   ========================================================= */
-
-.navbar nav {
-    display: flex !important;
-    visibility: visible !important;
-    opacity: 1 !important;
-}
-
-.navbar nav a {
-    display: inline-block !important;
-    visibility: visible !important;
-    opacity: 1 !important;
 }
