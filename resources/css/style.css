@@ -232,56 +232,6 @@ img {
 
 
 /* =========================================================
-   NAVBAR RESPONSIVE
-   ========================================================= */
-
-@media (max-width: 900px) {
-
-    .navbar {
-        width: 95%;
-        padding: 12px 14px;
-    }
-
-    .navbar nav {
-        display: flex;
-        gap: 2px;
-    }
-
-    .navbar nav a {
-        padding: 8px 8px;
-        font-size: 11px;
-    }
-
-    .nav-button {
-        padding: 9px 13px;
-        font-size: 11px;
-    }
-
-}
-
-
-@media (max-width: 650px) {
-
-    .navbar nav {
-        display: none;
-    }
-
-    .nav-button {
-        display: block;
-    }
-
-}
-
-
-@media (max-width: 400px) {
-
-    .nav-button {
-        display: none;
-    }
-
-}
-
-/* =========================================================
    HERO
    ========================================================= */
 
@@ -721,7 +671,6 @@ img {
 
 /* =========================================================
    PROJECTS
-   PORTFOLIO PROJECT SHOWCASE
    ========================================================= */
 
 .projects-list {
@@ -745,7 +694,6 @@ img {
 
 /* =========================================================
    ZAMS PROJECT PREVIEW
-   PORTFOLIO PREVIEW ONLY
    ========================================================= */
 
 .project-image {
@@ -852,7 +800,6 @@ img {
 
 /* =========================================================
    GOWN RENTAL PROJECT PREVIEW
-   PORTFOLIO PREVIEW ONLY
    ========================================================= */
 
 .project-two {
@@ -1564,14 +1511,54 @@ img {
 
 
 /* =========================================================
-   RESPONSIVE — 900PX
+   RESPONSIVE — TABLET / 900PX
    ========================================================= */
 
 @media (max-width: 900px) {
 
+    /* NAVBAR */
+
+    .navbar {
+        width: 95%;
+        padding: 10px 12px;
+
+        gap: 8px;
+    }
+
     .navbar nav {
+        display: flex;
+
+        gap: 2px;
+
+        flex: 1;
+
+        overflow-x: auto;
+
+        scrollbar-width: none;
+
+        -ms-overflow-style: none;
+    }
+
+    .navbar nav::-webkit-scrollbar {
         display: none;
     }
+
+    .navbar nav a {
+        padding: 8px 7px;
+
+        font-size: 10px;
+
+        flex-shrink: 0;
+    }
+
+    .nav-button {
+        padding: 9px 12px;
+
+        font-size: 10px;
+    }
+
+
+    /* HERO */
 
     .hero {
         grid-template-columns: 1fr;
@@ -1630,6 +1617,7 @@ img {
     .contact-grid {
         grid-template-columns: 1fr;
     }
+
 }
 
 
@@ -1665,6 +1653,7 @@ img {
 
         align-items: flex-start;
     }
+
 }
 
 
@@ -1676,11 +1665,47 @@ img {
 
     .navbar {
         margin-top: 12px;
+
+        padding: 9px 10px;
     }
+
+    .logo {
+        width: 38px;
+        height: 38px;
+
+        font-size: 18px;
+    }
+
+    /*
+       KEEP NAVIGATION VISIBLE ON PHONES.
+       It can be horizontally scrolled.
+    */
+
+    .navbar nav {
+        gap: 1px;
+
+        overflow-x: auto;
+
+        justify-content: flex-start;
+    }
+
+    .navbar nav a {
+        padding: 7px 6px;
+
+        font-size: 9px;
+    }
+
+    /*
+       Hide only Let's Talk on very small screens
+       so the navigation has more room.
+    */
 
     .nav-button {
         display: none;
     }
+
+
+    /* HERO */
 
     .hero h1 {
         letter-spacing: -3px;
@@ -1749,7 +1774,10 @@ img {
     .contact-heading h1 {
         letter-spacing: -3px;
     }
+
 }
+
+
 /* =========================================================
    PROJECT IMAGES — FIX
    ========================================================= */
@@ -1762,6 +1790,7 @@ img {
     overflow: hidden;
 
     display: flex;
+
     align-items: center;
     justify-content: center;
 
@@ -1769,7 +1798,9 @@ img {
 }
 
 
-/* ACTUAL PROJECT IMAGE */
+/* =========================================================
+   ACTUAL PROJECT IMAGE
+   ========================================================= */
 
 .project-preview {
     position: absolute;
@@ -1789,11 +1820,14 @@ img {
 
     z-index: 1;
 
-    transition: transform 0.6s ease;
+    transition:
+        transform 0.6s ease;
 }
 
 
-/* DARK OVERLAY */
+/* =========================================================
+   DARK OVERLAY
+   ========================================================= */
 
 .project-image-overlay {
     position: absolute;
@@ -1813,14 +1847,18 @@ img {
 }
 
 
-/* IMAGE ZOOM ON HOVER */
+/* =========================================================
+   IMAGE ZOOM ON HOVER
+   ========================================================= */
 
 .project-card:hover .project-preview {
     transform: scale(1.06);
 }
 
 
-/* PROJECT TITLE ON IMAGE */
+/* =========================================================
+   PROJECT TITLE ON IMAGE
+   ========================================================= */
 
 .project-image-content {
     position: absolute;
@@ -1828,7 +1866,8 @@ img {
     left: 50%;
     top: 50%;
 
-    transform: translate(-50%, -50%);
+    transform:
+        translate(-50%, -50%);
 
     z-index: 3;
 
@@ -1847,7 +1886,9 @@ img {
 }
 
 
-/* PROJECT NUMBER */
+/* =========================================================
+   PROJECT NUMBER
+   ========================================================= */
 
 .project-index {
     position: absolute;
@@ -1865,7 +1906,9 @@ img {
 }
 
 
-/* ZAMS */
+/* =========================================================
+   ZAMS
+   ========================================================= */
 
 .project-zams .project-image {
     background: #0b3515;
@@ -1908,7 +1951,9 @@ img {
 }
 
 
-/* GOWN RENTAL */
+/* =========================================================
+   GOWN RENTAL
+   ========================================================= */
 
 .project-gown .project-image {
     background: #20243a;
@@ -1937,15 +1982,19 @@ img {
 
     border-radius: 20px;
 
-    transition: 0.4s ease;
+    transition:
+        0.4s ease;
 }
 
 .project-card:hover {
-    border-color: rgba(255,255,255,0.18);
+    border-color:
+        rgba(255,255,255,0.18);
 
-    background: rgba(255,255,255,0.04);
+    background:
+        rgba(255,255,255,0.04);
 
-    transform: translateY(-5px);
+    transform:
+        translateY(-5px);
 }
 
 
@@ -1960,7 +2009,6 @@ img {
     }
 
 }
-
 
 @media (max-width: 600px) {
 
