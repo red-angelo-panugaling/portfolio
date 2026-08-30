@@ -2020,3 +2020,18 @@ img {
     }
 
 }
+/* =========================================================
+   NAVBAR VISIBILITY FIX
+   ========================================================= */
+
+.navbar nav {
+    display: flex !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.navbar nav a {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
