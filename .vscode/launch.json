@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open Portfolio",
+            "url": "file:///C:/Users/Red/Herd/np/resources/html/home.html",
+            "runtimeArgs": [
+                "--profile-directory=Profile 2"
+            ]
+        }
+    ]
+}
